@@ -19,7 +19,7 @@ My main areas of interest over the past few years have been AI agents and onchai
 
 ### Work
 
-I work as a Forward Deployed Engineer (FDE) at [Crossmint](https://www.crossmint.com/), helping companies move into the programmable economy. I work directly with their teams to integrate our APIs for stablecoins, digital assets, and agentic payments so they can build products and operate more efficiently.
+I currently work as a Forward Deployed Engineer (FDE) at [Crossmint](https://www.crossmint.com/) helping companies move into what we call "the programmable economy". I work directly with their teams to integrate our APIs for stablecoins, digital assets, and agentic payments so they can build top products and increase their productivity.
 
 Previously, I cofounded and ran **[Sail](https://sail.money)** (previously Fungi) as CEO, a venture-backed startup that built and operated money agents at scale. At Sail, I personally built and open-sourced:
 
